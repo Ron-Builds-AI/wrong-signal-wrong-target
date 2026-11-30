@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Wrong Signal and the Wrong Target? Router Margin, Difficulty and Gain on Seven Mixture-of-Experts Model Files and One Model at Six Experts"
+authors:
+  - given-names: "Ronald Lee"
+    family-names: "Hampton"
+    name-suffix: "Jr."
+    affiliation: "Independent researcher, VetTech Homefront; undergraduate student in artificial intelligence, University of Maryland Global Campus"
+version: "1.0"
+date-released: "2026-11-30"
+repository-code: "https://github.com/Ron-Builds-AI/wrong-signal-wrong-target"
+license: "CC-BY-4.0"
+abstract: >-
+  Methods that set the number of experts per token in a mixture-of-experts language model from the router's scores give more
+  experts where the router is unsure. This paper measures that signal and that target against what more experts buy. The margin
+  at the router's cut went with a more surprising next token in all seven model files read on two texts, from four base models
+  and three developers, after the first pre-registered read had predicted the opposite and failed; gpt-oss-20b is the named
+  exception over a whole text. On IBM Granite 3.1 1B-A400M at an average of 6 of its trained 8 experts, twelve shapes of a
+  difficulty oracle were barred against giving every token 6, and none beat it; a best split built from each token's measured
+  gain from more experts, run for real, read 0.0632 nats per token below the uniform 6, the room on that one model so far. No
+  saving in time or energy is claimed.
+keywords:
+  - "mixture of experts"
+  - "routing"
+  - "router margin"
+  - "expert allocation"
+  - "surprisal"
