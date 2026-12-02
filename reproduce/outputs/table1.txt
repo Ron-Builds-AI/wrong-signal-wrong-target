@@ -1,0 +1,10 @@
+TABLE 1, the perplexity column (exp of the mean surprisal over the scored rows of Text A).
+Model file | Rows | Perplexity
+Granite 1B, author's fine-tune, F32 | 25,500 | 6.4007
+Granite 1B, author's fine-tune, Q4_K_M | 25,500 | 6.6855
+Granite 3.1 1B-A400M instruct, Q4_0 | 25,500 | 6.3297
+Granite 3B, author's fine-tune, Q4_K_M | 25,500 | 6.5461
+Granite 3.1 3B-A800M instruct, Q4_K_M | 25,500 | 5.8043
+OLMoE-1B-7B-0924 instruct, Q4_K_M | 25,500 | 7.0020
+Qwen3-30B-A3B, Q4_K_M | 25,500 | 5.9139
+gpt-oss-20b, MXFP4 | 25,500 | 92.796

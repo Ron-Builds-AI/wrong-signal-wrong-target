@@ -1,0 +1,13 @@
+TABLE 2. The reads of the margin.
+Read | Model file | Text | Rows | rho(M,s) | AUROC | Within
+A3 | Granite 1B FT, F32 | R | 25,500 | +0.1037 | 0.5484 | +0.0735
+A3b | Granite 1B FT, F32 | A | 25,500 | +0.1240 | 0.5617 | +0.0933
+A3b | Granite 1B FT, F32 | S | 23,715 | +0.1278 | 0.5616 | +0.1191
+A3c | Granite 1B FT, Q4_K_M | A | 25,500 | +0.1236 | 0.5566 | +0.1029
+A3c | Granite 3.1 1B, Q4_0 | A | 25,500 | +0.1235 | 0.5516 | +0.0891
+A3c | Granite 3B FT, Q4_K_M | A | 25,500 | +0.0873 | 0.5378 | +0.0557
+A3c | Granite 3.1 3B, Q4_K_M | A | 25,500 | +0.1652 | 0.5770 | +0.0967
+A3d | OLMoE-1B-7B | A | 25,500 | +0.1202 | 0.5568 | +0.1316
+A3e | Qwen3-30B-A3B | A | 25,500 | +0.3997 | 0.7006 | +0.3856
+A3f | gpt-oss-20b, form 1 | A | 25,500 | -0.0224 | 0.4850 | +0.0327
+A3f | gpt-oss-20b, form 2 | A | 25,500 | -0.0857 | 0.4534 | -0.0228

@@ -1,0 +1,9 @@
+TABLE 4, intervals: 2000 resamples of the windows of Text A.
+Model file (Text A) | P | Interval
+Granite 1B FT, F32 | +0.0211 | +0.0005 to +0.0400
+Granite 1B FT, Q4_K_M | +0.0255 | +0.0040 to +0.0460
+Granite 3.1 1B, Q4_0 | +0.0062 | -0.0122 to +0.0246
+Granite 3B FT, Q4_K_M | +0.0120 | -0.0179 to +0.0427
+Granite 3.1 3B, Q4_K_M | +0.0623 | +0.0390 to +0.0846
+OLMoE-1B-7B | +0.1200 | +0.0994 to +0.1384
+Qwen3-30B-A3B | +0.2792 | +0.2368 to +0.3117

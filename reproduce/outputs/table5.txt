@@ -1,0 +1,9 @@
+TABLE 5. 90 windows; sign flips: 100000, seed 20261114, draws: the race's own (paper_draws.py).
+Rule (floor and ceiling) | Perplexity | Minus Stock | Below Stock | p
+Stock (8) | 5.9412 |  |  | 
+R (6 and 10)* | 5.9690 | +0.0047 | 40 of 90 | 0.0735
+F (6 and 10)* | 6.0048 | +0.0107 | 30 of 90 | 0.0038
+R (4 and 12) | 6.1889 | +0.0408 | 18 of 90 | 0.00001
+Top-p stand-in (4 to 12)* | 6.2356 | +0.0484 | 16 of 90 | 0.00001
+F (4 and 12) | 6.4767 | +0.0863 | 11 of 90 | 0.00001
+R against F (4 and 12): R lower by 0.0455 nats per token, in 71 of 90 windows, p = 0.00001.

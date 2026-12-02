@@ -1,0 +1,35 @@
+TABLE 7. The twelve shapes against PLAIN (uniform 6), 102 windows.
+Interval: 100000 resamples of the windows, seed 20261128, level 1 - 0.05/15, draws: Python's random module.
+Shape | Minus PLAIN | Barred interval | Lower in
+Hardest 10% 7, easiest 10% 5, rest 6 | +0.0005 | -0.0063 to +0.0074 | 48 of 102
+Hardest quarter 7, easiest quarter 5, rest 6 | -0.0004 | -0.0084 to +0.0078 | 46 of 102
+Thirds at 5, 6 and 7 | +0.0021 | -0.0069 to +0.0117 | 49 of 102
+Hardest 10% 8, easiest 20% 5, rest 6 | +0.0054 | -0.0018 to +0.0127 | 38 of 102
+Hardest half 7, rest 5 | +0.0183 | +0.0076 to +0.0294 | 33 of 102
+Fifths at 4 to 8 by difficulty rank | +0.0466 | +0.0281 to +0.0681 | 23 of 102
+Hardest quarter 8, easiest quarter 4, rest 6 | +0.0530 | +0.0338 to +0.0756 | 20 of 102
+Reverse: easiest half 7, hardest half 5 | +0.0563 | +0.0429 to +0.0699 | 12 of 102
+Hardest two thirds 7, rest 4 | +0.0568 | +0.0320 to +0.0855 | 24 of 102
+Hardest third 8, rest 5 | +0.0608 | +0.0473 to +0.0748 | 6 of 102
+In proportion to difficulty, 4 to 8 | +0.1499 | +0.1208 to +0.1832 | 1 of 102
+Hardest half 8, rest 4 | +0.1615 | +0.1309 to +0.1970 | 2 of 102
+
+TABLE 8. Every arm at an average of 6 experts per token, 102 windows.
+PLAIN identical in the two reads in 102 of 102 windows.
+Arm | Reads answer | Surprisal | Minus PLAIN | Lower in | Share of room
+Model's own 8, more work | no | 1.9179 | -0.0721 | 99 | more work
+Uniform 7, more work | no | 1.9334 | -0.0566 | 99 | more work
+PLAIN, uniform 6 | no | 1.9900 | 0 |  | 0
+Best split, run for real | yes | 1.9269 | -0.0632 | 90 | 1
+Gain yardstick, 7 and 5 | yes | 1.9369 | -0.0531 | 95 | 0.841
+Best difficulty shape of 12 | yes | 1.9896 | -0.0004 | 46 | 0.01
+Difficulty oracle, 7 and 5 | yes | 2.0123 | +0.0222 | 31 | -0.35
+Gain yardstick, 8 and 4 | yes | 2.0921 | +0.1021 | 30 | -1.62
+Abstention form | no | 2.0043 | +0.0143 | 32 | -0.23
+Review form | no | 2.0053 | +0.0153 | 34 | -0.24
+Margin rule R, 7 and 5 | no | 2.0139 | +0.0239 | 27 | -0.38
+Random, 7 and 5, 3 seeds | no | 2.0297 | +0.0397 | 11 | -0.63
+Stand-down form | no | 2.0479 | +0.0579 | 8 | -0.92
+Mirror F, 7 and 5 | no | 2.0740 | +0.0840 | 9 | -1.33
+Room (PLAIN minus best split): 0.0632, 95% interval 0.0522 to 0.0739, lower in 90 of 102 windows; draws: Python's random module.
+

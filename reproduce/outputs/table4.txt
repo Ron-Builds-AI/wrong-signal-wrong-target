@@ -1,0 +1,9 @@
+TABLE 4. The margin's own part, Text A, point values.
+Model file (Text A) | P | Holding H_out | Holding all three | Before any hold
+Granite 1B FT, F32 | +0.0211 | -0.0117 | -0.0034 | +0.1240
+Granite 1B FT, Q4_K_M | +0.0255 | -0.0059 | +0.0020 | +0.1236
+Granite 3.1 1B, Q4_0 | +0.0062 | +0.0085 | +0.0086 | +0.1235
+Granite 3B FT, Q4_K_M | +0.0120 | +0.0177 | +0.0175 | +0.0873
+Granite 3.1 3B, Q4_K_M | +0.0623 | +0.0370 | +0.0333 | +0.1652
+OLMoE-1B-7B | +0.1200 | +0.0237 | -0.0003 | +0.1202
+Qwen3-30B-A3B | +0.2792 | +0.0849 | +0.0546 | +0.3997

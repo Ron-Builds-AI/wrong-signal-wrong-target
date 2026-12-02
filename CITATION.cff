@@ -6,19 +6,29 @@ authors:
     family-names: "Hampton"
     name-suffix: "Jr."
     affiliation: "Independent researcher, VetTech Homefront; undergraduate student in artificial intelligence, University of Maryland Global Campus"
-version: "1.0"
-date-released: "2026-11-30"
+version: "1.1"
+date-released: "2026-12-02"
+doi: "10.5281/zenodo.24699616"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24699616"
+    description: "Every version of this work; resolves to the newest"
+  - type: doi
+    value: "10.5281/zenodo.24699617"
+    description: "Version 1.0, 30 November 2026"
 repository-code: "https://github.com/Ron-Builds-AI/wrong-signal-wrong-target"
 license: "CC-BY-4.0"
 abstract: >-
   Methods that set the number of experts per token in a mixture-of-experts language model from the router's scores give more
   experts where the router is unsure. This paper measures that signal and that target against what more experts buy. The margin
-  at the router's cut went with a more surprising next token in all seven model files read on two texts, from four base models
-  and three developers, after the first pre-registered read had predicted the opposite and failed; gpt-oss-20b is the named
-  exception over a whole text. On IBM Granite 3.1 1B-A400M at an average of 6 of its trained 8 experts, twelve shapes of a
-  difficulty oracle were barred against giving every token 6, and none beat it; a best split built from each token's measured
-  gain from more experts, run for real, read 0.0632 nats per token below the uniform 6, the room on that one model so far. No
-  saving in time or energy is claimed.
+  at the router's cut, the k-th minus the (k+1)-th router probability, went with a more surprising next token in all seven model
+  files read on two texts, from four base models and three developers, after the first pre-registered read had predicted the
+  opposite and failed, while the router's top-two gap went the assumed way in six of the seven files on the first text;
+  gpt-oss-20b is the named exception over a whole text. On IBM Granite 3.1 1B-A400M at an average of 6 of its trained 8 experts,
+  every tested shape of a difficulty oracle was compared with giving every token 6 under a rule frozen in advance, and none beat
+  it; a best split built from each token's measured gain from more experts, run for real, was 0.0632 nats per token below the
+  uniform 6, so the room on that one model is at least that large, and a second run of the same recipe on another text was
+  0.0684 below. No saving in time or energy is claimed.
 keywords:
   - "mixture of experts"
   - "routing"
